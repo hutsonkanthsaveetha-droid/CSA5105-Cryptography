@@ -1,0 +1,9 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Administrator>affine_cipher.exe
+
+Enter plaintext: HELLO WORLD
+Enter value of a: 5
+Enter value of b: 8
+Encrypted text: RCLLA OAPLX

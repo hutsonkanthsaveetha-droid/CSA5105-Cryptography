@@ -1,0 +1,8 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Administrator>vigenere_cipher.exe
+
+Enter plaintext: ATTACK AT DAWN
+Enter key: LEMON
+Encrypted text: LXFOPV EF RNHR

@@ -1,0 +1,16 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Administrator>playfair_cipher.exe
+
+Enter keyword: MONARCHY
+Enter plaintext: INSTRUMENTS
+
+Playfair Matrix:
+M O N A R
+C H Y B D
+E F G I K
+L P Q S T
+U V W X Z
+
+Encrypted text: GATLMZCLRQXA
